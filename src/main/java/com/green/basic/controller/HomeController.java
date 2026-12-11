@@ -204,7 +204,9 @@ public class HomeController {
 			
 			System.out.println("a=" + vo.getA());
 			System.out.println("b=" + vo.getB());
-			return "nonemodel";			
+			return "nonemodel";	
+			
+			//?주소로 들어온게 아니기때문에 param을 쓸 수 없음
 					
 	}
 	
